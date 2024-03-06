@@ -1,0 +1,1 @@
+![MedallinCartelOrgImg](https://media.discordapp.net/attachments/524898749911400458/1214866257921441792/organization.jpg?ex=65faab5f&is=65e8365f&hm=89e1ff060784f0aa4c42f4bbdaf1c98a8605b1c410f0e66e12f34f832d9629c2&=&format=webp&width=730&height=410)
